@@ -54,5 +54,6 @@ public class Program3a {
         ref = new WindEnergy(2, "Chitradurga Wind Farm", 6500);
         System.out.println("\n--- Wind Energy ---");
         ref.display();
+        System.out.println("\nName: Yyug Mohapatro | USN: 1BM25CS321");
     }
 }

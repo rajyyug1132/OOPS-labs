@@ -38,6 +38,8 @@ public class Program1 {
         for (Student s : students)
             s.display();
 
+        System.out.println("\nName: Yyug Mohapatro | USN: 1BM25CS321");
+
         sc.close();
     }
 }
